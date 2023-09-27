@@ -1,0 +1,1 @@
+[Revisión Template SRS Alvaro Yuli](https://campusuccedu-my.sharepoint.com/:f:/g/personal/jacobo_solarte_campusucc_edu_co/EtU5n2s-QVNGu_HwCHjCVvoBALaGZU4gG6sDVERMiUIXyw?e=uo1aYk)
